@@ -1,0 +1,66 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgb(62, 159, 211);
+    height: 40px;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+li:hover{
+    background-color:blanchedalmond;
+}
+
+a{
+    padding-top: 5px;
+}
+
+.navbar_items{
+    position: relative;
+    top: 5px;
+}
+
+.dropdown{
+    width: 100px;
+    text-align: left;
+    border-radius: 5px;
+    box-shadow: 1px 1px 5px gray;
+    display: none;
+}
+
+ul{
+    padding: 0px 0px 0px 20px;
+}
+
+
+.navbar:has(#home:hover) .dropdown{
+    display: block;
+    position: absolute;
+    left: 0%;
+    top: 10px;
+    background-color: cornsilk;
+    cursor: pointer;
+    font-size: 17px;
+}
+.dropdown:hover{
+    display: block;
+    position: absolute;
+    left: 0%;
+    top: 10px;
+    background-color: cornsilk;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+
+
+#dropdown_ul{
+    border: 0px;
+    list-style: none;
+    padding-left: 0px;
+}
+
